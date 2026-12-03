@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102d62">
+<meta name="description" content="Страховой Эксперт — ОСАГО, КАСКО, ОСГОП и страхование от БПЛА. Волжский и вся Россия.">
+<title>Страховой Эксперт | ОСАГО, КАСКО, ОСГОП, БПЛА</title>
+<style>
+:root{--navy:#102d62;--blue:#1556a6;--gold:#ffc928;--ink:#17243a;--muted:#607087;--line:#e1eaf5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#f7faff;line-height:1.55}a{color:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}.brand{font-weight:900;color:var(--navy);font-size:18px;line-height:1.1}.brand small{display:block;color:#62738c;font-size:10px;letter-spacing:.1em;margin-top:5px}.navlinks{display:flex;gap:22px;font-size:14px;color:#42536c}.navlinks a{text-decoration:none}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:999px;font-weight:800;padding:12px 20px;cursor:pointer}.primary{background:var(--gold);color:#18233a;box-shadow:0 7px 18px #f4c12e44}.secondary{border:1px solid #c8d8ee;color:var(--navy);background:#fff}
+.hero{background:linear-gradient(125deg,#0b2450,#1556a6 58%,#287ac4);color:#fff;padding:54px 0}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:32px;align-items:center}.eyebrow{display:inline-block;background:#ffffff1c;border:1px solid #ffffff3b;padding:7px 13px;border-radius:99px;color:#e5f1ff;font-size:13px;font-weight:750}h1{font-size:clamp(35px,5vw,58px);line-height:1.04;letter-spacing:-.04em;margin:20px 0 16px}.hero p{font-size:18px;color:#e5efff;max-width:560px}.hero strong{color:var(--gold)}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:23px 0}.hero .secondary{color:#fff;background:#ffffff12;border-color:#ffffff66}.phone{font-size:clamp(24px,3vw,32px);font-weight:900;margin-top:16px}.phone a{text-decoration:none}.hero-art img{width:100%;display:block;border-radius:22px;border:1px solid #ffffff55;box-shadow:0 22px 60px #06173570}.art-caption{font-size:11px;color:#d7e6fb;margin:8px 4px}.hero-card{background:#ffffff14;border:1px solid #ffffff3b;border-radius:22px;padding:18px;box-shadow:0 22px 60px #06173570}.hero-tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{background:#ffffff1a;border:1px solid #ffffff30;border-radius:16px;padding:18px 14px}.tile i{font-style:normal;font-size:30px;display:block;margin-bottom:10px}.tile b{display:block;font-size:20px}.tile span{font-size:13px;color:#d7e6fb}.tile.gold{background:var(--gold);border-color:var(--gold);color:#18233a}.tile.gold span{color:#3a4458}
+section{padding:68px 0}.head{text-align:center;max-width:720px;margin:0 auto 34px}.kicker{color:#1c65b5;text-transform:uppercase;letter-spacing:.13em;font-size:12px;font-weight:900}h2{font-size:clamp(28px,3.5vw,40px);line-height:1.15;color:var(--navy);margin:9px 0 12px;letter-spacing:-.03em}.head p{color:var(--muted);margin:0}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.service{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 20px;box-shadow:0 8px 26px #173a6510}.icon{width:52px;height:52px;border-radius:15px;background:#eaf3ff;display:grid;place-items:center;font-size:27px;margin-bottom:15px}.service h3{margin:0 0 8px;color:var(--navy);font-size:19px}.service p{margin:0;color:var(--muted);font-size:14px}.service a{display:inline-block;margin-top:15px;color:#1556a6;font-weight:850;font-size:14px;text-decoration:none}
+.benefits{background:#edf5ff}.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.benefit{background:#fff;border:1px solid #dce8f7;border-radius:16px;padding:22px}.benefit b{display:block;color:var(--navy);font-size:17px;margin-bottom:5px}.benefit span{font-size:14px;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:27px}.panel h3{margin:0 0 9px;color:var(--navy);font-size:22px}.panel p{color:var(--muted)}.fine{font-size:12px;color:#75849a}.qr{display:block;width:max-content;background:#fff;padding:12px;border:1px solid var(--line);border-radius:14px;margin-top:6px}.qr svg{display:block;width:168px;height:168px}.qr-cap{font-size:13px;color:var(--muted);margin-top:8px}
+.form-area{background:#f0f6ff}.form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;max-width:760px;margin:auto;box-shadow:0 12px 35px #173a6510}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:800;color:#354966}input,select,textarea{width:100%;padding:13px 14px;border:1px solid #cbd9ea;border-radius:11px;font:inherit;color:var(--ink);background:#fff}textarea{min-height:90px;resize:vertical}.form-note{font-size:12px;color:#74839a}.form button{margin-top:16px}.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.form-actions .btn{margin-top:0;font:inherit;font-weight:800}
+.contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .head p{color:#d7e6fb}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:20px;padding:25px}.contact-phone{font-size:clamp(26px,4vw,36px);font-weight:900;text-decoration:none}.contact-card p{color:#dceaff}.contact .secondary{color:#fff;background:#ffffff10;border-color:#ffffff70}.contact a:not(.btn){color:#fff}.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+footer{background:#091d40;color:#b9cce7;padding:20px 0;font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.wa-float.tg-float{background:#2a9bd8;bottom:70px}.wa-float{position:fixed;right:18px;bottom:18px;z-index:20;background:#1fba67;color:white;text-decoration:none;font-weight:850;border-radius:999px;padding:13px 18px;box-shadow:0 8px 24px #09284a55}
+@media(max-width:850px){.hero-grid,.split,.contact-grid{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}.benefit-grid{grid-template-columns:1fr 1fr}.navlinks{display:none}.hero{padding:42px 0}}
+@media(max-width:520px){.wrap{width:calc(100% - 28px)}.services,.benefit-grid,.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.nav .btn{padding:10px 14px;font-size:13px}.hero p{font-size:16px}section{padding:52px 0}.form{padding:20px}.wa-float{right:12px;bottom:12px;padding:11px 15px}.wa-float.tg-float{bottom:62px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <div class="brand">СТРАХОВОЙ ЭКСПЕРТ<small>ОСАГО · КАСКО · ОСГОП · БПЛА</small></div>
+ <nav class="navlinks"><a href="#services">Услуги</a><a href="#about">Преимущества</a><a href="#request">Заявка</a><a href="#contacts">Контакты</a></nav>
+ <a class="btn primary" href="tel:+79608813656">Позвонить</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div>
+ <span class="eyebrow">Волжский и вся Россия</span>
+ <h1>Страхование<br><strong>без лишних хлопот</strong></h1>
+ <p>Подбор и оформление страховых решений для автомобилистов, пассажирских перевозок и защиты от БПЛА.</p>
+ <div class="actions"><a class="btn primary" href="https://agentpolis.ru/widgets/osago_b2c/1139f8395751f63210bf80375ff9d5c078c912e8" target="_blank" rel="noopener">Рассчитать ОСАГО</a><a class="btn secondary" href="#services">Все услуги</a></div>
+ <div class="phone"><a href="tel:+79608813656">+7 (960) 881-36-56</a></div><div style="color:#d7e6fb;font-size:14px">Звонки, WhatsApp и Telegram</div>
+ </div><div class="hero-art"><div class="hero-card"><div class="hero-tiles">
+  <div class="tile gold"><i>🚘</i><b>ОСАГО</b><span>Расчёт онлайн</span></div>
+  <div class="tile"><i>🛡️</i><b>КАСКО</b><span>Подбор программы</span></div>
+  <div class="tile"><i>🚌</i><b>ОСГОП</b><span>Для перевозчиков</span></div>
+  <div class="tile"><i><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="12" y="12" width="8" height="8" rx="2.5" fill="currentColor"/><path d="M13 13 7.5 7.5M19 13l5.5-5.5M13 19l-5.5 5.5M19 19l5.5 5.5"/><ellipse cx="6" cy="6" rx="4.5" ry="1.7"/><ellipse cx="26" cy="6" rx="4.5" ry="1.7"/><ellipse cx="6" cy="26" rx="4.5" ry="1.7"/><ellipse cx="26" cy="26" rx="4.5" ry="1.7"/></svg></i><b>БПЛА</b><span>Защита от БПЛА</span></div>
+ </div><div class="art-caption">Страховой Эксперт · Волжский и вся Россия</div></div></div></div></section>
+
+<section id="services"><div class="wrap"><div class="head"><div class="kicker">Наши направления</div><h2>Подберём страховое решение под вашу задачу</h2><p>Четыре направления работы — с консультацией и помощью в оформлении.</p></div>
+<div class="services">
+ <article class="service"><div class="icon">🚘</div><h3>ОСАГО</h3><p>Расчёт предложений нескольких страховых компаний. Категории A, B, C. Работа со всеми регионами России.</p><a href="https://agentpolis.ru/widgets/osago_b2c/1139f8395751f63210bf80375ff9d5c078c912e8" target="_blank" rel="noopener">Перейти к расчёту →</a></article>
+ <article class="service"><div class="icon">🛡️</div><h3>КАСКО</h3><p>Помощь с подбором программы страхования автомобиля. Условия и стоимость зависят от автомобиля и выбранной программы.</p><a href="tel:+79608813656">Уточнить условия →</a></article>
+ <article class="service"><div class="icon">🚌</div><h3>ОСГОП</h3><p>Страхование гражданской ответственности перевозчика перед пассажирами. Проконсультируем по оформлению.</p><a href="tel:+79608813656">Обсудить оформление →</a></article>
+ <article class="service"><div class="icon"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="#1556a6" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="12" y="12" width="8" height="8" rx="2.5" fill="#1556a6"/><path d="M13 13 7.5 7.5M19 13l5.5-5.5M13 19l-5.5 5.5M19 19l5.5 5.5"/><ellipse cx="6" cy="6" rx="4.5" ry="1.7"/><ellipse cx="26" cy="6" rx="4.5" ry="1.7"/><ellipse cx="6" cy="26" rx="4.5" ry="1.7"/><ellipse cx="26" cy="26" rx="4.5" ry="1.7"/></svg></div><h3>Страхование от БПЛА</h3><p>Страховая защита от рисков, связанных с БПЛА. Подберём решение с учётом вашей ситуации и условий страховщика.</p><a href="tel:+79608813656">Уточнить условия →</a></article>
+</div></div></section>
+
+<section class="benefits" id="about"><div class="wrap"><div class="head"><div class="kicker">Почему обращаются к нам</div><h2>Опыт, внимание и помощь на каждом этапе</h2><p>Сопровождаем клиента от расчёта до оформления полиса.</p></div>
+<div class="benefit-grid">
+ <div class="benefit"><b>Более 10 лет опыта</b><span>Опыт работы в сфере страхования.</span></div>
+ <div class="benefit"><b>Волжский и вся Россия</b><span>Дистанционная работа с клиентами из разных регионов.</span></div>
+ <div class="benefit"><b>Сравнение предложений</b><span>Помощь в сравнении расчётов нескольких страховых компаний по ОСАГО.</span></div>
+ <div class="benefit"><b>Учет КБМ</b><span>Учитываем доступную скидку за безаварийную езду при расчёте ОСАГО.</span></div>
+ <div class="benefit"><b>Помощь с восстановлением КБМ</b><span>Помогаем разобраться с восстановлением коэффициента бонус-малус.</span></div>
+ <div class="benefit"><b>Проверка полиса</b><span>Сведения о полисе ОСАГО онлайн.</span></div>
+</div></div></section>
+
+<section><div class="wrap split">
+ <div class="panel"><h3>Рассчитать ОСАГО</h3><p>Откройте форму расчёта и сравните предложения страховых компаний.</p><a class="btn primary" href="https://agentpolis.ru/widgets/osago_b2c/1139f8395751f63210bf80375ff9d5c078c912e8" target="_blank" rel="noopener">Открыть расчёт ОСАГО</a><p class="fine">Итоговая стоимость зависит от данных автомобиля, водителей и условий страховщика.</p></div>
+ <div class="panel"><h3>Восстановление КБМ</h3><p>Перейдите к форме восстановления коэффициента бонус-малус.</p><a class="qr" href="https://agentpolis.ru/widgets/osago_b2c/1139f8395751f63210bf80375ff9d5c078c912e8" target="_blank" rel="noopener"><svg viewBox="0 0 37 37" width="168" height="168" shape-rendering="crispEdges" role="img" aria-label="QR-код: расчёт ОСАГО и восстановление КБМ" xmlns="http://www.w3.org/2000/svg"><rect width="37" height="37" fill="#fff"/><path fill="#000" d="M0 0h7v1h-7zM8 0h1v1h-1zM10 0h5v1h-5zM16 0h1v1h-1zM20 0h1v1h-1zM22 0h3v1h-3zM26 0h3v1h-3zM30 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h2v1h-2zM14 1h1v1h-1zM16 1h2v1h-2zM19 1h1v1h-1zM22 1h1v1h-1zM24 1h2v1h-2zM30 1h1v1h-1zM36 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM14 2h5v1h-5zM21 2h2v1h-2zM24 2h1v1h-1zM27 2h2v1h-2zM30 2h1v1h-1zM32 2h3v1h-3zM36 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM11 3h2v1h-2zM15 3h2v1h-2zM18 3h2v1h-2zM23 3h1v1h-1zM25 3h4v1h-4zM30 3h1v1h-1zM32 3h3v1h-3zM36 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h2v1h-2zM13 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM21 4h1v1h-1zM23 4h1v1h-1zM25 4h4v1h-4zM30 4h1v1h-1zM32 4h3v1h-3zM36 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h3v1h-3zM12 5h5v1h-5zM18 5h2v1h-2zM26 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h7v1h-7zM8 7h1v1h-1zM10 7h1v1h-1zM13 7h6v1h-6zM21 7h1v1h-1zM23 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM6 8h4v1h-4zM12 8h8v1h-8zM21 8h4v1h-4zM27 8h7v1h-7zM36 8h1v1h-1zM0 9h1v1h-1zM2 9h2v1h-2zM9 9h4v1h-4zM14 9h1v1h-1zM17 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h1v1h-1zM31 9h3v1h-3zM35 9h1v1h-1zM2 10h1v1h-1zM4 10h3v1h-3zM14 10h2v1h-2zM18 10h1v1h-1zM20 10h1v1h-1zM23 10h1v1h-1zM27 10h1v1h-1zM29 10h1v1h-1zM31 10h1v1h-1zM33 10h1v1h-1zM1 11h1v1h-1zM3 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM11 11h2v1h-2zM15 11h5v1h-5zM21 11h1v1h-1zM24 11h1v1h-1zM26 11h3v1h-3zM31 11h1v1h-1zM33 11h3v1h-3zM1 12h3v1h-3zM6 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM12 12h3v1h-3zM16 12h1v1h-1zM19 12h4v1h-4zM24 12h1v1h-1zM29 12h3v1h-3zM33 12h4v1h-4zM0 13h1v1h-1zM4 13h2v1h-2zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h2v1h-2zM23 13h1v1h-1zM25 13h1v1h-1zM27 13h2v1h-2zM32 13h2v1h-2zM1 14h3v1h-3zM5 14h5v1h-5zM12 14h1v1h-1zM14 14h2v1h-2zM20 14h2v1h-2zM23 14h7v1h-7zM31 14h4v1h-4zM2 15h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM13 15h5v1h-5zM19 15h1v1h-1zM21 15h2v1h-2zM24 15h1v1h-1zM27 15h2v1h-2zM31 15h2v1h-2zM34 15h1v1h-1zM2 16h2v1h-2zM6 16h1v1h-1zM9 16h1v1h-1zM12 16h2v1h-2zM17 16h1v1h-1zM19 16h3v1h-3zM24 16h1v1h-1zM26 16h1v1h-1zM28 16h3v1h-3zM33 16h2v1h-2zM2 17h1v1h-1zM11 17h1v1h-1zM14 17h1v1h-1zM16 17h3v1h-3zM22 17h2v1h-2zM25 17h1v1h-1zM27 17h1v1h-1zM31 17h2v1h-2zM34 17h2v1h-2zM1 18h2v1h-2zM5 18h4v1h-4zM10 18h5v1h-5zM16 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM23 18h3v1h-3zM27 18h2v1h-2zM31 18h4v1h-4zM0 19h1v1h-1zM2 19h1v1h-1zM4 19h1v1h-1zM7 19h4v1h-4zM12 19h3v1h-3zM17 19h2v1h-2zM21 19h1v1h-1zM23 19h2v1h-2zM26 19h1v1h-1zM28 19h1v1h-1zM30 19h2v1h-2zM33 19h3v1h-3zM0 20h1v1h-1zM2 20h2v1h-2zM6 20h2v1h-2zM9 20h1v1h-1zM12 20h2v1h-2zM15 20h3v1h-3zM21 20h2v1h-2zM26 20h1v1h-1zM28 20h4v1h-4zM33 20h2v1h-2zM0 21h1v1h-1zM3 21h3v1h-3zM12 21h1v1h-1zM15 21h1v1h-1zM18 21h1v1h-1zM22 21h2v1h-2zM26 21h3v1h-3zM31 21h2v1h-2zM35 21h1v1h-1zM0 22h1v1h-1zM3 22h4v1h-4zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h2v1h-2zM20 22h2v1h-2zM23 22h2v1h-2zM27 22h2v1h-2zM31 22h5v1h-5zM0 23h1v1h-1zM2 23h2v1h-2zM5 23h1v1h-1zM7 23h1v1h-1zM13 23h1v1h-1zM17 23h5v1h-5zM24 23h1v1h-1zM27 23h1v1h-1zM29 23h4v1h-4zM34 23h1v1h-1zM36 23h1v1h-1zM1 24h2v1h-2zM5 24h5v1h-5zM11 24h1v1h-1zM13 24h6v1h-6zM21 24h3v1h-3zM26 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM33 24h2v1h-2zM36 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM4 25h1v1h-1zM9 25h4v1h-4zM14 25h1v1h-1zM20 25h1v1h-1zM23 25h2v1h-2zM27 25h1v1h-1zM29 25h1v1h-1zM31 25h2v1h-2zM2 26h2v1h-2zM5 26h6v1h-6zM15 26h1v1h-1zM20 26h2v1h-2zM23 26h5v1h-5zM31 26h1v1h-1zM3 27h1v1h-1zM5 27h1v1h-1zM10 27h3v1h-3zM15 27h3v1h-3zM19 27h4v1h-4zM24 27h1v1h-1zM28 27h1v1h-1zM31 27h1v1h-1zM33 27h3v1h-3zM0 28h2v1h-2zM6 28h2v1h-2zM9 28h1v1h-1zM11 28h4v1h-4zM17 28h6v1h-6zM24 28h1v1h-1zM28 28h7v1h-7zM36 28h1v1h-1zM8 29h1v1h-1zM11 29h2v1h-2zM15 29h1v1h-1zM17 29h1v1h-1zM22 29h4v1h-4zM27 29h2v1h-2zM32 29h1v1h-1zM35 29h1v1h-1zM0 30h7v1h-7zM8 30h1v1h-1zM12 30h1v1h-1zM14 30h2v1h-2zM17 30h1v1h-1zM20 30h1v1h-1zM22 30h3v1h-3zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM35 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM11 31h1v1h-1zM13 31h2v1h-2zM16 31h2v1h-2zM19 31h3v1h-3zM23 31h2v1h-2zM28 31h1v1h-1zM32 31h3v1h-3zM0 32h1v1h-1zM2 32h3v1h-3zM6 32h1v1h-1zM8 32h2v1h-2zM11 32h1v1h-1zM13 32h1v1h-1zM18 32h1v1h-1zM21 32h1v1h-1zM26 32h1v1h-1zM28 32h7v1h-7zM36 32h1v1h-1zM0 33h1v1h-1zM2 33h3v1h-3zM6 33h1v1h-1zM11 33h2v1h-2zM14 33h1v1h-1zM16 33h1v1h-1zM18 33h1v1h-1zM20 33h1v1h-1zM22 33h4v1h-4zM28 33h4v1h-4zM34 33h3v1h-3zM0 34h1v1h-1zM2 34h3v1h-3zM6 34h1v1h-1zM9 34h2v1h-2zM14 34h1v1h-1zM16 34h1v1h-1zM22 34h4v1h-4zM29 34h2v1h-2zM34 34h1v1h-1zM0 35h1v1h-1zM6 35h1v1h-1zM12 35h3v1h-3zM17 35h1v1h-1zM21 35h1v1h-1zM32 35h4v1h-4zM0 36h7v1h-7zM8 36h1v1h-1zM14 36h2v1h-2zM17 36h1v1h-1zM19 36h3v1h-3zM31 36h1v1h-1zM33 36h4v1h-4z"/></svg></a><div class="qr-cap">Наведите камеру телефона на QR-код или нажмите на него</div><p class="fine">Возможность и порядок восстановления зависят от обстоятельств и данных в системе.</p></div>
+</div></section>
+
+<section class="form-area" id="request"><div class="wrap"><div class="head"><div class="kicker">Оставить заявку</div><h2>Какой полис вас интересует?</h2><p>Заполните форму и выберите, куда отправить: WhatsApp, Telegram или почта.</p></div>
+<form class="form" id="leadForm">
+ <div class="fields">
+  <div class="field"><label for="name">Ваше имя</label><input id="name" name="name" placeholder="Как к вам обращаться" required></div>
+  <div class="field"><label for="phone">Телефон для связи</label><input id="phone" name="phone" type="tel" placeholder="+7..." required></div>
+  <div class="field full"><label for="kind">Вид страхования</label><select id="kind" name="kind" required><option value="">Выберите услугу</option><option>ОСАГО</option><option>КАСКО</option><option>ОСГОП</option><option>Страхование от БПЛА</option><option>Восстановление КБМ</option></select></div>
+  <div class="field full"><label for="comment">Комментарий (необязательно)</label><textarea id="comment" name="comment" placeholder="Кратко опишите, что нужно рассчитать или оформить"></textarea></div>
+ </div>
+ <div class="form-actions"><button class="btn primary" type="submit">Отправить в WhatsApp</button><button class="btn secondary" type="button" data-send="tg">Отправить в Telegram</button><button class="btn secondary" type="button" data-send="mail">Отправить на почту</button></div>
+ <div class="form-note" id="formStatus" role="status">После нажатия откроется выбранный мессенджер или почтовая программа с готовым текстом. Заявку отправляете вы сами.</div>
+</form></div></section>
+
+<section class="contact" id="contacts"><div class="wrap"><div class="head"><div class="kicker" style="color:#ffd54b">Свяжитесь с нами</div><h2>Поможем подобрать страховое решение</h2><p>Волжский и вся Россия</p></div>
+<div class="contact-grid">
+ <div class="contact-card"><div style="font-size:13px;color:#dceaff;font-weight:800">СТРАХОВОЙ ЭКСПЕРТ</div><a class="contact-phone" href="tel:+79608813656">+7 (960) 881-36-56</a><p>Телефон, WhatsApp и Telegram</p><div class="contact-actions"><a class="btn primary" href="https://wa.me/79608813656" target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn secondary" href="https://t.me/+79608813656" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn secondary" href="tel:+79608813656">Позвонить</a></div></div>
+ <div class="contact-card"><b>Электронная почта</b><p><a href="mailto:yan.osago@yandex.ru">yan.osago@yandex.ru</a></p><b>ВКонтакте</b><p><a href="https://m.vk.ru/yan.osago" target="_blank" rel="noopener">vk.ru/yan.osago</a></p><b>Полис ОСАГО</b><p><a href="https://nsis.ru/products/osago/" target="_blank" rel="noopener">Проверка полиса ОСАГО</a></p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><span>© Страховой Эксперт</span><span>ОСАГО · КАСКО · ОСГОП · БПЛА — Волжский и вся Россия</span></div></footer>
+<a class="wa-float tg-float" href="https://t.me/+79608813656" target="_blank" rel="noopener" aria-label="Написать в Telegram">Telegram</a>
+<a class="wa-float" href="https://wa.me/79608813656" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">WhatsApp</a>
+<script>
+(function(){
+ var form=document.getElementById('leadForm'),status=document.getElementById('formStatus'),
+     note=status.textContent,PHONE='79608813656',MAIL='yan.osago@yandex.ru';
+ function message(){
+  var f=new FormData(form);
+  return ['Заявка с сайта «Страховой Эксперт»','Имя: '+f.get('name'),'Телефон: '+f.get('phone'),'Услуга: '+f.get('kind'),'Комментарий: '+(f.get('comment')||'не указан')].join('\n');
+ }
+ form.addEventListener('submit',function(e){
+  e.preventDefault();
+  window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(message()),'_blank','noopener');
+  status.textContent=note;
+ });
+ form.querySelectorAll('[data-send]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+   if(!form.reportValidity())return;
+   var msg=message();
+   if(btn.dataset.send==='mail'){
+    location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Заявка на страхование')+'&body='+encodeURIComponent(msg.replace(/\n/g,'\r\n'));
+    status.textContent=note;
+    return;
+   }
+   var copied=navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(msg):Promise.reject();
+   copied.then(function(){status.textContent='Текст заявки скопирован. Вставьте его в чат Telegram и отправьте.';},
+               function(){status.textContent='Не удалось скопировать текст автоматически. Скопируйте данные из формы и отправьте их в Telegram вручную.';});
+   window.open('https://t.me/+'+PHONE,'_blank','noopener');
+  });
+ });
+})();
+</script>
+</body></html>
